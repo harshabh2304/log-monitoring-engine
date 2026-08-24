@@ -1,0 +1,6 @@
+{
+    "clangd.arguments": [
+        "KylinIdeTeam.kylin-cpp-pack"
+    ],
+    "clangd.checkUpdates": false
+}
